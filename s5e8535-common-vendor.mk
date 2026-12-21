@@ -154,5 +154,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/s5e8535-common/proprietary/vendor/etc/vintf/manifest/vendor.samsung.hardware.thermal@1.0-manifest.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/vendor.samsung.hardware.thermal@1.0-manifest.xml
 
 PRODUCT_PACKAGES += \
+    vendor.samsung.hardware.audio@1.0 \
     vendor.samsung.hardware.thermal@1.0 \
     vendor.samsung.hardware.thermal@1.0-service
