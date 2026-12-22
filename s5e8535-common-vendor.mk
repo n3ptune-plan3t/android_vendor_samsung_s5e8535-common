@@ -92,7 +92,7 @@ PRODUCT_PACKAGES += \
     libExtIRTA \
     libVendorSemDataProps \
     libVendorSemTelephonyProps \
-    lib_profiler \
+    lib_profiler-samsung \
     libegis_fp_normal_sensor_test \
     libengmode_client \
     libgf_in_system_lib \

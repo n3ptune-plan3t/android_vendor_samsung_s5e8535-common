@@ -1284,7 +1284,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "lib_profiler",
+    name: "lib_profiler-samsung",
     owner: "samsung",
     strip: {
         none: true,
@@ -1292,7 +1292,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/lib_profiler.so",
+                "proprietary/vendor/lib64/lib_profiler-samsung.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -1479,7 +1479,7 @@ cc_prebuilt_library_shared {
                 "android.hardware.graphics.mapper@2.0",
                 "android.hardware.graphics.mapper@3.0",
                 "android.hardware.graphics.mapper@4.0",
-                "lib_profiler",
+                "lib_profiler-samsung",
                 "libbase",
                 "libcamera_metadata",
                 "libcutils",
@@ -1516,7 +1516,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libsamsungcamerahalutils.so",
             ],
             shared_libs: [
-                "lib_profiler",
+                "lib_profiler-samsung",
                 "libcamera_metadata",
                 "libcutils",
                 "libgrallocusage",
@@ -1555,7 +1555,7 @@ cc_prebuilt_library_shared {
                 "android.hardware.graphics.mapper@2.0",
                 "android.hardware.graphics.mapper@3.0",
                 "android.hardware.graphics.mapper@4.0",
-                "lib_profiler",
+                "lib_profiler-samsung",
                 "libbase",
                 "libcamera_metadata",
                 "libcutils",
@@ -2296,7 +2296,7 @@ cc_prebuilt_binary {
                 "libhidlbase",
                 "liblog",
                 "libutils",
-                "lib_profiler",
+                "lib_profiler-samsung",
                 "vendor.samsung.hardware.camera.device-V1-ndk",
                 "vendor.samsung.hardware.camera.provider-V1-ndk",
                 "libc++",
